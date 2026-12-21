@@ -1,0 +1,22 @@
+name: store-order-v1
+description: Deterministic, checkpointed order pipeline. Order authorization and limit checks run in code.
+max_steps: 5
+checkpoint_storage: file
+steps:
+  - validate
+  - price
+  - order_limit
+  - place
+  - confirm
+tools_by_step:
+  validate: []
+  price: [get_price]
+  order_limit: []
+  place: [place_order]
+  confirm: []
+limits:
+  quantity_max: 10000
+  order_total_cad_cents: 1000000
+resume:
+  durable_idempotency_key: sha256(user_subject, request_id)
+  raw_access_token_in_checkpoint: false

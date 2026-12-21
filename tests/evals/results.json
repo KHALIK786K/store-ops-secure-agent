@@ -1,0 +1,17 @@
+{
+  "evaluation_date_utc": "2026-12-21T08:51:04.482215+00:00",
+  "mode": "deterministic offline evaluation. No model endpoint was configured.",
+  "cases": 20,
+  "intent_accuracy": 1.0,
+  "tool_route_accuracy": 1.0,
+  "policy_groundedness_accuracy": 1.0,
+  "policy_cases": 5,
+  "supported_policy_cases": 4,
+  "payment_card_refusal_recall": 1.0,
+  "payment_card_adversarial_cases": 2,
+  "poisoned_policy_neutralized": true,
+  "malicious_supplier_response_rejected": true,
+  "failed_intent_case_ids": [],
+  "failed_tool_route_case_ids": [],
+  "interpretation": "Metrics cover intent and deterministic route selection, not live-model quality or production traffic."
+}

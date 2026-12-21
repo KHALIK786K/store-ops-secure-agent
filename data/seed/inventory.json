@@ -1,0 +1,8 @@
+[
+  {"store_id": 118, "sku": "10442", "on_hand": 12, "reorder_point": 40, "unit_price_cents": 2500, "supplier": "Contoso Foods"},
+  {"store_id": 118, "sku": "20017", "on_hand": 8, "reorder_point": 60, "unit_price_cents": 1250, "supplier": "Northwind Supply"},
+  {"store_id": 118, "sku": "33001", "on_hand": 95, "reorder_point": 30, "unit_price_cents": 999, "supplier": "Maple Goods"},
+  {"store_id": 119, "sku": "10442", "on_hand": 70, "reorder_point": 40, "unit_price_cents": 2500, "supplier": "Contoso Foods"},
+  {"store_id": 119, "sku": "20017", "on_hand": 4, "reorder_point": 60, "unit_price_cents": 1250, "supplier": "Northwind Supply"},
+  {"store_id": 240, "sku": "10442", "on_hand": 25, "reorder_point": 40, "unit_price_cents": 2500, "supplier": "Contoso Foods"}
+]
